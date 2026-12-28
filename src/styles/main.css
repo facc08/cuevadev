@@ -1,0 +1,68 @@
+/* Design tokens: replace with the real colors and fonts later */
+:root {
+  --color-bg: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #5c5c5c;
+  --color-border: #e2e2e2;
+  --font-body: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --container-width: 1160px;
+  --gutter: 24px;
+}
+
+/* Minimal reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+a {
+  color: inherit;
+}
+
+/* Layout helpers */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: 64px;
+}
+
+.section + .section {
+  border-top: 1px solid var(--color-border);
+}
+
+.section__title {
+  margin-bottom: 16px;
+  font-size: 1.75rem;
+}
